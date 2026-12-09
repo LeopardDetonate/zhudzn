@@ -1,0 +1,24 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.runtime/
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+research_runs/
+research_bootstrap/
+private/
+data/
+_data_/
+work/
+*.local.*
+.env
+.env.*
+*.sqlite3*
+*.log
+*.bundle
+*.zip
+*.whl
+*.tar.gz
